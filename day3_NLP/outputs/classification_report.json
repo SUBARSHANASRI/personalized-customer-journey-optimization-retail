@@ -1,0 +1,50 @@
+{
+  "model_comparison": {
+    "logistic_regression": {
+      "accuracy": 0.9337,
+      "precision_macro": 0.9357,
+      "recall_macro": 0.9269,
+      "f1_macro": 0.931
+    },
+    "multinomial_nb": {
+      "accuracy": 0.9025,
+      "precision_macro": 0.9005,
+      "recall_macro": 0.8949,
+      "f1_macro": 0.8975
+    }
+  },
+  "best_model": "logistic_regression",
+  "detailed_report": {
+    "negative": {
+      "precision": 0.9304347826086956,
+      "recall": 0.9067796610169492,
+      "f1-score": 0.9184549356223176,
+      "support": 236.0
+    },
+    "neutral": {
+      "precision": 0.9489795918367347,
+      "recall": 0.9073170731707317,
+      "f1-score": 0.9276807980049875,
+      "support": 205.0
+    },
+    "positive": {
+      "precision": 0.9278074866310161,
+      "recall": 0.9665738161559888,
+      "f1-score": 0.946793997271487,
+      "support": 359.0
+    },
+    "accuracy": 0.93375,
+    "macro avg": {
+      "precision": 0.9357406203588154,
+      "recall": 0.92689018344789,
+      "f1-score": 0.930976576966264,
+      "support": 800.0
+    },
+    "weighted avg": {
+      "precision": 0.934007890903397,
+      "recall": 0.93375,
+      "f1-score": 0.9335362167729415,
+      "support": 800.0
+    }
+  }
+}

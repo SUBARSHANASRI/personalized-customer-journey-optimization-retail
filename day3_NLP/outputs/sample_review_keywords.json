@@ -1,0 +1,222 @@
+[
+  {
+    "review_text":"Great blender! Delivery was fast and the material quality exceeded my expectations.",
+    "sentiment":"positive",
+    "top_keywords":[
+      "fast",
+      "exceed",
+      "material",
+      "expectation",
+      "great"
+    ]
+  },
+  {
+    "review_text":"Not bad, not great - the headphones and its battery life are just average.",
+    "sentiment":"neutral",
+    "top_keywords":[
+      "just",
+      "bad",
+      "battery",
+      "life",
+      "average"
+    ]
+  },
+  {
+    "review_text":"Terrible experience with this blender, the build quality simply does not work.",
+    "sentiment":"negative",
+    "top_keywords":[
+      "terrible",
+      "simp",
+      "build",
+      "experience",
+      "blender"
+    ]
+  },
+  {
+    "review_text":"The laptop stand meets basic expectations, material quality performance is standard.",
+    "sentiment":"neutral",
+    "top_keywords":[
+      "standard",
+      "performance",
+      "meet",
+      "basic",
+      "material"
+    ]
+  },
+  {
+    "review_text":"The running shoes broke after a week, truly disappointed with the warranty.",
+    "sentiment":"negative",
+    "top_keywords":[
+      "week",
+      "broke",
+      "tru",
+      "disappoint",
+      "warranty"
+    ]
+  },
+  {
+    "review_text":"This blender is amazing, genuinely the best purchase I made this year.",
+    "sentiment":"positive",
+    "top_keywords":[
+      "genuine",
+      "purchase",
+      "year",
+      "amaz",
+      "best"
+    ]
+  },
+  {
+    "review_text":"I absolutely love the camera, it works really and the comfort is fantastic.",
+    "sentiment":"positive",
+    "top_keywords":[
+      "love",
+      "absolute",
+      "real",
+      "comfort",
+      "camera"
+    ]
+  },
+  {
+    "review_text":"Do not buy this backpack, really defective and the warranty is useless.",
+    "sentiment":"negative",
+    "top_keywords":[
+      "useles",
+      "defective",
+      "real",
+      "buy",
+      "warranty"
+    ]
+  },
+  {
+    "review_text":"The running shoes meets basic expectations, battery life performance is standard.",
+    "sentiment":"neutral",
+    "top_keywords":[
+      "standard",
+      "performance",
+      "meet",
+      "basic",
+      "life"
+    ]
+  },
+  {
+    "review_text":"Do not buy this office chair, unfortunately defective and the user interface is useless.",
+    "sentiment":"negative",
+    "top_keywords":[
+      "unfortunate",
+      "useles",
+      "defective",
+      "buy",
+      "interface"
+    ]
+  },
+  {
+    "review_text":"Not bad, not great - the headphones and its warranty are just average.",
+    "sentiment":"neutral",
+    "top_keywords":[
+      "just",
+      "bad",
+      "average",
+      "warranty",
+      "great"
+    ]
+  },
+  {
+    "review_text":"I regret buying the running shoes, unfortunately poor quality and slow delivery.",
+    "sentiment":"negative",
+    "top_keywords":[
+      "unfortunate",
+      "regret",
+      "slow",
+      "poor",
+      "buy"
+    ]
+  },
+  {
+    "review_text":"Five stars for this coffee maker, really impressed with the return policy.",
+    "sentiment":"neutral",
+    "top_keywords":[
+      "star",
+      "five",
+      "impress",
+      "real",
+      "return"
+    ]
+  },
+  {
+    "review_text":"The coffee maker does the job, the comfort could be better but it's acceptable.",
+    "sentiment":"neutral",
+    "top_keywords":[
+      "better",
+      "acceptable",
+      "job",
+      "comfort",
+      "coffee"
+    ]
+  },
+  {
+    "review_text":"Five stars for this coffee maker, genuinely impressed with the packaging.",
+    "sentiment":"positive",
+    "top_keywords":[
+      "genuine",
+      "impress",
+      "star",
+      "five",
+      "packag"
+    ]
+  },
+  {
+    "review_text":"I absolutely love the backpack, it works genuinely and the user interface is fantastic. However, average running shoes, delivery took a while but the sound quality is functional.",
+    "sentiment":"positive",
+    "top_keywords":[
+      "genuine",
+      "functional",
+      "took",
+      "absolute",
+      "love"
+    ]
+  },
+  {
+    "review_text":"The yoga mat arrived quickly and the return policy is exactly what I needed, wonderful experience.",
+    "sentiment":"positive",
+    "top_keywords":[
+      "wonderful",
+      "need",
+      "quick",
+      "exact",
+      "return"
+    ]
+  },
+  {
+    "review_text":"I absolutely love the yoga mat, it works really and the material quality is fantastic.",
+    "sentiment":"positive",
+    "top_keywords":[
+      "love",
+      "absolute",
+      "real",
+      "material",
+      "yoga"
+    ]
+  },
+  {
+    "review_text":"I regret buying the smartwatch, really poor quality and slow delivery. However, i absolutely love the backpack, it works honestly and the return policy is fantastic.",
+    "sentiment":"negative",
+    "top_keywords":[
+      "poor",
+      "regret",
+      "slow",
+      "absolute",
+      "love"
+    ]
+  },
+  {
+    "review_text":"Average office chair, delivery took a while but the build quality is functional.",
+    "sentiment":"neutral",
+    "top_keywords":[
+      "took",
+      "functional",
+      "average",
+      "build",
+      "chair"
+    ]
+  }
+]

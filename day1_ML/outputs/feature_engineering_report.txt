@@ -1,0 +1,47 @@
+Feature Engineering Report - Day 1 (ML Level)
+==============================================
+
+New engineered features derived from raw customer behavior data:
+
+1. avg_spend_per_purchase
+   = total_spend_last_year / total_purchases_last_year
+   Rationale: normalizes spend by purchase count, separating "big spenders per
+   order" from "frequent small-basket" customers - a distinction raw spend
+   alone cannot capture.
+
+2. engagement_score
+   = sessions_last_30d * avg_session_duration_min
+   Rationale: a single scalar proxy for overall site engagement, combining
+   visit frequency and visit depth.
+
+3. is_inactive_60d
+   = 1 if days_since_last_purchase > 60 else 0
+   Rationale: converts a continuous recency signal into a binary "at risk"
+   flag aligned with typical retail re-engagement windows.
+
+4. purchase_frequency
+   = (total_purchases_last_year / tenure_days) * 100
+   Rationale: normalizes purchase count by customer tenure so that new and
+   long-standing customers are compared fairly.
+
+5. ticket_to_purchase_ratio
+   = support_tickets_last_year / (total_purchases_last_year + 1)
+   Rationale: proxy for dissatisfaction relative to purchase activity;
+   customers who file many tickets relative to how much they buy are more
+   likely to be at risk.
+
+Missing-value handling:
+- Numeric features: median imputation (robust to outliers such as
+  total_spend_last_year).
+- Categorical features: most-frequent-category imputation.
+
+Scaling:
+- All numeric features are standardized (zero mean, unit variance) via
+  StandardScaler so that models sensitive to feature magnitude (e.g.
+  Logistic Regression, SVM) are not biased toward large-scale features
+  such as total_spend_last_year or tenure_days.
+
+Encoding:
+- Categorical features (region, device_type, acquisition_channel,
+  loyalty_tier) are one-hot encoded with unknown-category handling enabled
+  for robustness against unseen categories at inference time.

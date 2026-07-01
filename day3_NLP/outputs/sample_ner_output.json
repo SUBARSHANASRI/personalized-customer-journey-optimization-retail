@@ -1,0 +1,284 @@
+[
+  {
+    "review_text": "The headphones arrived quickly and the warranty is exactly what I needed, wonderful experience.",
+    "sentiment": "positive",
+    "entities": [
+      {
+        "text": "headphones",
+        "label": "PRODUCT",
+        "start": 4,
+        "end": 14
+      },
+      {
+        "text": "warranty",
+        "label": "FEATURE",
+        "start": 39,
+        "end": 47
+      }
+    ]
+  },
+  {
+    "review_text": "Five stars for this backpack, really impressed with the material quality. However, i regret buying the running shoes, unfortunately poor quality and slow delivery.",
+    "sentiment": "positive",
+    "entities": [
+      {
+        "text": "backpack",
+        "label": "PRODUCT",
+        "start": 20,
+        "end": 28
+      },
+      {
+        "text": "material quality",
+        "label": "FEATURE",
+        "start": 56,
+        "end": 72
+      },
+      {
+        "text": "running shoes",
+        "label": "PRODUCT",
+        "start": 103,
+        "end": 116
+      }
+    ]
+  },
+  {
+    "review_text": "The yoga mat meets basic expectations, build quality performance is standard. However, terrible experience with this headphones, the return policy simply does not work.",
+    "sentiment": "neutral",
+    "entities": [
+      {
+        "text": "yoga mat",
+        "label": "PRODUCT",
+        "start": 4,
+        "end": 12
+      },
+      {
+        "text": "build quality",
+        "label": "FEATURE",
+        "start": 39,
+        "end": 52
+      },
+      {
+        "text": "headphones",
+        "label": "PRODUCT",
+        "start": 117,
+        "end": 127
+      },
+      {
+        "text": "return policy",
+        "label": "FEATURE",
+        "start": 133,
+        "end": 146
+      }
+    ]
+  },
+  {
+    "review_text": "The camera is okay, the material quality works as described, nothing special.",
+    "sentiment": "neutral",
+    "entities": [
+      {
+        "text": "camera",
+        "label": "PRODUCT",
+        "start": 4,
+        "end": 10
+      },
+      {
+        "text": "material quality",
+        "label": "FEATURE",
+        "start": 24,
+        "end": 40
+      }
+    ]
+  },
+  {
+    "review_text": "Extremely disappointed, the headphones arrived damaged and the customer support is missing.",
+    "sentiment": "neutral",
+    "entities": [
+      {
+        "text": "headphones",
+        "label": "PRODUCT",
+        "start": 28,
+        "end": 38
+      },
+      {
+        "text": "customer support",
+        "label": "FEATURE",
+        "start": 63,
+        "end": 79
+      }
+    ]
+  },
+  {
+    "review_text": "The yoga mat arrived quickly and the sound quality is exactly what I needed, wonderful experience.",
+    "sentiment": "positive",
+    "entities": [
+      {
+        "text": "yoga mat",
+        "label": "PRODUCT",
+        "start": 4,
+        "end": 12
+      },
+      {
+        "text": "sound quality",
+        "label": "FEATURE",
+        "start": 37,
+        "end": 50
+      }
+    ]
+  },
+  {
+    "review_text": "Fantastic smartwatch, worth every penny. The user interface is a game changer.",
+    "sentiment": "positive",
+    "entities": [
+      {
+        "text": "smartwatch",
+        "label": "PRODUCT",
+        "start": 10,
+        "end": 20
+      },
+      {
+        "text": "user interface",
+        "label": "FEATURE",
+        "start": 45,
+        "end": 59
+      }
+    ]
+  },
+  {
+    "review_text": "The headphones is overpriced for such a low quality material quality, waste of money.",
+    "sentiment": "negative",
+    "entities": [
+      {
+        "text": "headphones",
+        "label": "PRODUCT",
+        "start": 4,
+        "end": 14
+      },
+      {
+        "text": "material quality",
+        "label": "FEATURE",
+        "start": 52,
+        "end": 68
+      }
+    ]
+  },
+  {
+    "review_text": "It's a decent headphones, the battery life is fine for the price.",
+    "sentiment": "neutral",
+    "entities": [
+      {
+        "text": "headphones",
+        "label": "PRODUCT",
+        "start": 14,
+        "end": 24
+      },
+      {
+        "text": "battery life",
+        "label": "FEATURE",
+        "start": 30,
+        "end": 42
+      }
+    ]
+  },
+  {
+    "review_text": "The smartwatch is overpriced for such a low quality return policy, waste of money.",
+    "sentiment": "negative",
+    "entities": [
+      {
+        "text": "smartwatch",
+        "label": "PRODUCT",
+        "start": 4,
+        "end": 14
+      },
+      {
+        "text": "return policy",
+        "label": "FEATURE",
+        "start": 52,
+        "end": 65
+      }
+    ]
+  },
+  {
+    "review_text": "This headphones is amazing, genuinely the best purchase I made this year.",
+    "sentiment": "neutral",
+    "entities": [
+      {
+        "text": "headphones",
+        "label": "PRODUCT",
+        "start": 5,
+        "end": 15
+      }
+    ]
+  },
+  {
+    "review_text": "Do not buy this camera, honestly defective and the build quality is useless.",
+    "sentiment": "negative",
+    "entities": [
+      {
+        "text": "camera",
+        "label": "PRODUCT",
+        "start": 16,
+        "end": 22
+      },
+      {
+        "text": "build quality",
+        "label": "FEATURE",
+        "start": 51,
+        "end": 64
+      }
+    ]
+  },
+  {
+    "review_text": "Average smartwatch, delivery took a while but the user interface is functional.",
+    "sentiment": "neutral",
+    "entities": [
+      {
+        "text": "smartwatch",
+        "label": "PRODUCT",
+        "start": 8,
+        "end": 18
+      },
+      {
+        "text": "user interface",
+        "label": "FEATURE",
+        "start": 50,
+        "end": 64
+      }
+    ]
+  },
+  {
+    "review_text": "Extremely disappointed, the running shoes arrived damaged and the material quality is missing.",
+    "sentiment": "neutral",
+    "entities": [
+      {
+        "text": "running shoes",
+        "label": "PRODUCT",
+        "start": 28,
+        "end": 41
+      },
+      {
+        "text": "material quality",
+        "label": "FEATURE",
+        "start": 66,
+        "end": 82
+      }
+    ]
+  },
+  {
+    "review_text": "The blender arrived quickly and the sound quality is exactly what I needed, wonderful experience.",
+    "sentiment": "positive",
+    "entities": [
+      {
+        "text": "blender",
+        "label": "PRODUCT",
+        "start": 4,
+        "end": 11
+      },
+      {
+        "text": "sound quality",
+        "label": "FEATURE",
+        "start": 36,
+        "end": 49
+      }
+    ]
+  }
+]

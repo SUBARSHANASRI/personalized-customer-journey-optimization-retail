@@ -1,0 +1,102 @@
+{
+  "backpack": {
+    "n_mentions": 446,
+    "positive_highlight": "Great backpack! Delivery was fast and the return policy exceeded my expectations.",
+    "negative_highlight": "Do not buy this backpack, really defective and the warranty is useless.",
+    "sentiment_breakdown": {
+      "positive": 199,
+      "negative": 141,
+      "neutral": 106
+    }
+  },
+  "smartwatch": {
+    "n_mentions": 469,
+    "positive_highlight": "Fantastic smartwatch, worth every penny. The user interface is a game changer.",
+    "negative_highlight": "I regret buying the smartwatch, honestly poor quality and slow delivery.",
+    "sentiment_breakdown": {
+      "positive": 202,
+      "negative": 137,
+      "neutral": 130
+    }
+  },
+  "blender": {
+    "n_mentions": 439,
+    "positive_highlight": "Great blender! Delivery was fast and the material quality exceeded my expectations.",
+    "negative_highlight": "Terrible experience with this blender, the build quality simply does not work.",
+    "sentiment_breakdown": {
+      "positive": 210,
+      "negative": 123,
+      "neutral": 106
+    }
+  },
+  "running shoes": {
+    "n_mentions": 468,
+    "positive_highlight": "The running shoes arrived quickly and the material quality is exactly what I needed, wonderful experience.",
+    "negative_highlight": "The running shoes broke after a week, truly disappointed with the warranty.",
+    "sentiment_breakdown": {
+      "positive": 210,
+      "negative": 139,
+      "neutral": 119
+    }
+  },
+  "headphones": {
+    "n_mentions": 492,
+    "positive_highlight": "Excellent quality headphones. The customer support makes everyday use so much easier.",
+    "negative_highlight": "Do not buy this headphones, unfortunately defective and the return policy is useless.",
+    "sentiment_breakdown": {
+      "positive": 217,
+      "negative": 153,
+      "neutral": 122
+    }
+  },
+  "office chair": {
+    "n_mentions": 451,
+    "positive_highlight": "I absolutely love the office chair, it works truly and the user interface is fantastic.",
+    "negative_highlight": "Do not buy this office chair, unfortunately defective and the user interface is useless.",
+    "sentiment_breakdown": {
+      "positive": 190,
+      "negative": 152,
+      "neutral": 109
+    }
+  },
+  "laptop stand": {
+    "n_mentions": 405,
+    "positive_highlight": "This laptop stand is amazing, truly the best purchase I made this year.",
+    "negative_highlight": "Worst laptop stand I have purchased, customer service ignored my complaint about the battery life.",
+    "sentiment_breakdown": {
+      "positive": 182,
+      "negative": 112,
+      "neutral": 111
+    }
+  },
+  "coffee maker": {
+    "n_mentions": 453,
+    "positive_highlight": "Five stars for this coffee maker, genuinely impressed with the packaging.",
+    "negative_highlight": "The coffee maker broke after a week, honestly disappointed with the comfort.",
+    "sentiment_breakdown": {
+      "positive": 213,
+      "neutral": 126,
+      "negative": 114
+    }
+  },
+  "yoga mat": {
+    "n_mentions": 437,
+    "positive_highlight": "The yoga mat arrived quickly and the return policy is exactly what I needed, wonderful experience.",
+    "negative_highlight": "The build quality on this yoga mat stopped working immediately, very frustrating.",
+    "sentiment_breakdown": {
+      "positive": 201,
+      "negative": 131,
+      "neutral": 105
+    }
+  },
+  "camera": {
+    "n_mentions": 462,
+    "positive_highlight": "I absolutely love the camera, it works really and the comfort is fantastic.",
+    "negative_highlight": "Highly recommend the camera, customer support was helpful and the sound quality is superb.",
+    "sentiment_breakdown": {
+      "positive": 198,
+      "negative": 145,
+      "neutral": 119
+    }
+  }
+}

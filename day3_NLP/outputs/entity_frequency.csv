@@ -1,0 +1,21 @@
+label,text,count
+FEATURE,battery life,397
+FEATURE,build quality,431
+FEATURE,comfort,408
+FEATURE,customer support,670
+FEATURE,material quality,404
+FEATURE,packaging,412
+FEATURE,return policy,428
+FEATURE,sound quality,425
+FEATURE,user interface,415
+FEATURE,warranty,419
+PRODUCT,backpack,451
+PRODUCT,blender,446
+PRODUCT,camera,467
+PRODUCT,coffee maker,458
+PRODUCT,headphones,499
+PRODUCT,laptop stand,414
+PRODUCT,office chair,456
+PRODUCT,running shoes,471
+PRODUCT,smartwatch,475
+PRODUCT,yoga mat,444
